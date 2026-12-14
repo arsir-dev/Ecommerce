@@ -34,14 +34,20 @@ class SplashActivity : ComponentActivity() {
                 LaunchedEffect(destination) {
                     when (destination) {
                         SplashDestination.LOGIN -> {
-                            Log.e("TAG", "onCreate: $destination", )
-                            val intent = Intent(this@SplashActivity, Class.forName("com.android.ecommerce.MainActivity"))
+                            Log.e("TAG", "onCreate: $destination")
+                            val intent = Intent(this@SplashActivity, Class.forName("com.android.login.LoginActivity"))
                             startActivity(intent)
                             finish()
                         }
                         SplashDestination.ONBOARDING -> {
-                            Log.e("TAG", "onCreate: $destination", )
+                            Log.e("TAG", "onCreate: $destination")
                             val intent = Intent(this@SplashActivity, Class.forName("com.android.feature.onboarding.OnboardingActivity"))
+                            startActivity(intent)
+                            finish()
+                        }
+                        SplashDestination.HOME -> {
+                            Log.e("TAG", "onCreate: $destination")
+                            val intent = Intent(this@SplashActivity, Class.forName("com.android.home.HomeActivity"))
                             startActivity(intent)
                             finish()
                         }
@@ -63,7 +69,7 @@ class SplashActivity : ComponentActivity() {
 
 @Preview(showBackground = true)
 @Composable
-fun SplashPreview() {
+fun SplashActivityPreview() {
     EcommerceTheme {
         SplashScreen()
     }

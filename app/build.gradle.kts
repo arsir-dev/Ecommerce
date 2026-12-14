@@ -8,12 +8,12 @@ plugins {
 
 android {
     namespace = "com.android.ecommerce"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.android.ecommerce"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
@@ -56,6 +56,8 @@ dependencies {
     implementation(project(":feature:splash"))
     implementation(project(":feature:onboarding"))
     implementation(project(":data:onboarding"))
+    implementation(project(":feature:login"))
+    implementation(project(":feature:home"))
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
 

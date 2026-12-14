@@ -41,6 +41,7 @@ android {
 
 dependencies {
     implementation(project(":data:onboarding"))
+    implementation(project(":data:auth"))
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
 

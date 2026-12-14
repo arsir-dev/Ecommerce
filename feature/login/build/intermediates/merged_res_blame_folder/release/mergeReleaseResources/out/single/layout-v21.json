@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.android.login-release-53:/layout-v21/notification_template_icon_group.xml",
+        "source": "com.android.login-core-1.13.1-27:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.android.login-release-53:/layout-v21/notification_action_tombstone.xml",
+        "source": "com.android.login-core-1.13.1-27:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "com.android.login-release-53:/layout-v21/notification_template_custom_big.xml",
+        "source": "com.android.login-core-1.13.1-27:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.android.login-release-53:/layout-v21/notification_action.xml",
+        "source": "com.android.login-core-1.13.1-27:/layout-v21/notification_action.xml"
+    }
+]

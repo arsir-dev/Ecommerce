@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.android.login-release-53:/layout-sw600dp-v13/design_layout_snackbar.xml",
+        "source": "com.android.login-material-1.10.0-49:/layout-sw600dp-v13/design_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.android.login-release-53:/layout-sw600dp-v13/mtrl_layout_snackbar.xml",
+        "source": "com.android.login-material-1.10.0-49:/layout-sw600dp-v13/mtrl_layout_snackbar.xml"
+    }
+]

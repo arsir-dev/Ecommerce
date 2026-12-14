@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default (English) Strings -->
+    <string name="sign_in">SIGN IN</string>
+    <string name="shoply_for_you">Shoply For You</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="change_language">Ganti ke Bahasa Indonesia</string>
+    <string name="login_with_biometrics">Login with Biometrics</string>
+    <string name="biometric_prompt_title">Biometric Login</string>
+    <string name="biometric_prompt_subtitle">Log in using your biometric credential</string>
+    <string name="cancel">Cancel</string>
+</resources>

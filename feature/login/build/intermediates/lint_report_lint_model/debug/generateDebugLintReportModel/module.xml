@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="C:\Users\HP\AndroidStudioProjects\Ecommerce\feature\login"
+    name=":feature:login"
+    type="LIBRARY"
+    maven="Ecommerce.feature:login:unspecified"
+    agpVersion="8.4.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\HP\AppData\Local\Android\Sdk\platforms\android-34\android.jar;C:\Users\HP\AppData\Local\Android\Sdk\build-tools\34.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>

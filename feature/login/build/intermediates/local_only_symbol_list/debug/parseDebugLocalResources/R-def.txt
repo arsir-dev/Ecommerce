@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+drawable logobiometrik
+string biometric_prompt_subtitle
+string biometric_prompt_title
+string cancel
+string change_language
+string login_with_biometrics
+string password
+string shoply_for_you
+string sign_in
+string username

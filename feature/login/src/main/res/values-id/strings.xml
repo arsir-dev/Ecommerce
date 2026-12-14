@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Indonesian Strings -->
+    <string name="sign_in">MASUK</string>
+    <string name="shoply_for_you">Shoply Untukmu</string>
+    <string name="username">Nama Pengguna</string>
+    <string name="password">Kata Sandi</string>
+    <string name="change_language">Change to English</string>
+    <string name="login_with_biometrics">Masuk dengan Biometrik</string>
+    <string name="biometric_prompt_title">Login Biometrik</string>
+    <string name="biometric_prompt_subtitle">Masuk menggunakan kredensial biometrik Anda</string>
+    <string name="cancel">Batal</string>
+</resources>
